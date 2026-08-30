@@ -1,0 +1,33 @@
+# Data and checkpoints (download via links in README.md)
+data/*.json
+data/*.jsonl
+evaluation/dataset/*.json
+output/
+exp/
+Models/
+checkpoint-*/
+*.bin
+*.safetensors
+*.pt
+*.ckpt
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Logs / caches
+*.log
+log_folder/
+.hf_cache/
+cache/
+
+# Env / IDE
+.env
+.venv/
+.vscode/
+.idea/
+.DS_Store

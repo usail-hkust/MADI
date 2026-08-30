@@ -1,0 +1,241 @@
+{
+  "architectures": [
+    "Qwen2_5_VL_TSForConditionalGeneration"
+  ],
+  "attention_dropout": 0.0,
+  "auto_map": {
+    "AutoConfig": "configuration_qwen2_5_vl.Qwen2_5_VL_TSConfig",
+    "AutoModel": "modeling_qwen2_5_vl.Qwen2_5_VL_TSForConditionalGeneration",
+    "AutoModelForCausalLM": "modeling_qwen2_5_vl.Qwen2_5_VL_TSForConditionalGeneration",
+    "AutoProcessor": "processing_qwen2_5_vl_ts.Qwen2_5_VL_TSProcessor"
+  },
+  "bos_token_id": 151643,
+  "eos_token_id": 151645,
+  "vision_start_token_id": 151652,
+  "vision_end_token_id": 151653,
+  "vision_token_id": 151654,
+  "image_token_id": 151655,
+  "video_token_id": 151656,
+  "hidden_act": "silu",
+  "hidden_size": 3584,
+  "ignore_index": -100,
+  "initializer_range": 0.02,
+  "intermediate_size": 18944,
+  "max_position_embeddings": 128000,
+  "max_window_layers": 28,
+  "model_type": "qwen2_5_vl",
+  "num_attention_heads": 28,
+  "num_hidden_layers": 28,
+  "num_key_value_heads": 4,
+  "rms_norm_eps": 1e-06,
+  "rope_theta": 1000000.0,
+  "sliding_window": 32768,
+  "tie_word_embeddings": false,
+  "torch_dtype": "float16",
+  "transformers_version": "4.52.4",
+  "ts": {
+    "embedding_dim": 16,
+    "hidden_size": 1792,
+    "hidden_act": "silu",
+    "num_heads": 16,
+    "intermediate_size": 3420,
+    "out_hidden_size": 3584,
+    "max_length": 32768,
+    "max_sequence_length": 32768,
+    "num_layers": 5,
+    "patch_size": 8,
+    "use_position_embedding": true,
+    "use_position_idx": false
+  },
+  "ts_img": {
+    "plot_style": "line_long",
+    "fig_h": 1,
+    "fig_w": 1,
+    "fig_dpi": 224,
+    "dpi_factor": 1,
+    "preprocess": false
+  },
+  "align": {
+    "use_disentangle": true,
+    "disentangle_param": {
+      "mode": "add",
+      "use_lin": true,
+      "use_quant": true,
+      "use_vqlib": true,
+      "use_club": false,
+      "use_homo_cpc": false,
+      "use_ori_cpc": false,
+      "vqlib_param": {
+        "base_class": "vq",
+        "hier_param": {
+          "num_levels": 3,
+          "hier_booksize": true,
+          "hier_assign": false,
+          "coarse_first": true,
+          "hier_ratio": 2,
+          "use_residual": true,
+          "use_proj": true,
+          "use_attn_pool": false
+        },
+        "no_discrete": false,
+        "use_encoder": true,
+        "code_same": false,
+        "use_inter_recon": false,
+        "inter_new_param": true,
+        "use_rotation": true,
+        "ema_decay": 0.8,
+        "use_lowrank": false,
+        "use_factorize": false,
+        "use_kmeans_init": false,
+        "lowrank_dim": 512,
+        "use_cosine": false,
+        "use_expire": false,
+        "use_multihead": false,
+        "num_heads": 8
+      },
+      "quant_param": {
+        "num_embeds": 1024,
+        "code_lw": 0.2,
+        "recon_lw": 0.06,
+        "use_ema": false
+      },
+      "loss": {
+        "recon": 0.0,
+        "ortho": 0.16,
+        "homo_factor": 1.0
+      },
+      "cl": {
+        "use_cl": true,
+        "no_ori": false,
+        "use_stat": false,
+        "homo_cl": true,
+        "hetero_cl": false,
+        "hetero_dist": false,
+        "hetero_uniform": true,
+        "ts_detach": true
+      },
+      "fuse": {
+        "use_fuse": true,
+        "q": "ori",
+        "kv": "nosem-hetero",
+        "fuse_details": false,
+        "fuse_details_ori": false,
+        "fuse_homo": false
+      }
+    },
+    "cl_align": true,
+    "cl_loss": {
+      "ts": 0.025,
+      "img": 0.0,
+      "series": 0.015,
+      "global": 0.0,
+      "stat": 0.015,
+      "dist": 0.02,
+      "uniform": 0.0025
+    },
+    "cl_param": {
+      "series": false,
+      "global": false,
+      "stat": true,
+      "dist": false,
+      "no_stat_enc": true,
+      "dist_type": "euc",
+      "stat_detach": true,
+      "disable_ori": false
+    },
+    "attn_align": true,
+    "attn_mode": "text_para_d&p",
+    "disable_text_guide": false,
+    "disable_interact": false,
+    "decomp_type": "amp",
+    "d&p_param": {
+      "no_ts": false,
+      "no_img": true,
+      "trainable_fuse": false
+    },
+    "gen_param": {
+      "recon": 0.02,
+      "kl": 0.0001
+    },
+    "use_ts_stat": false,
+    "fuse_param": {
+      "adadd_mode": "single",
+      "stat_mode": "both",
+      "gran": "dim",
+      "no_stat_enc": false,
+      "img_simple": false
+    },
+    "pattern_loss": {
+      "div": 0.02
+    },
+    "num_tokens": 8,
+    "prepend_ts": true,
+    "prepend_param": {
+      "use_special_token": false,
+      "no_ts": false,
+      "no_img": false,
+      "img2ts": false
+    },
+    "extra_loss_factor": 1.0,
+    "text_first": false,
+    "no_text_q": true,
+    "use_cross": false,
+    "use_raw": true,
+    "use_detach": false,
+    "del_ffn": false,
+    "use_proto": false,
+    "proto_loss": {
+      "div": 0.002,
+      "assign": 0.002,
+      "nop2c": true,
+      "proto_only": false,
+      "rand_proto": false
+    },
+    "add_prompt": false,
+    "add_patch_stat": false,
+    "prompt_token_id": 151670,
+    "del_img": false,
+    "del_ts": false,
+    "use_patch": true,
+    "no_img_proj": true,
+    "text_no_former": true,
+    "fuse_text_pooler": true
+  },
+  "ts_token_end_index": 151666,
+  "ts_token_start_index": 151665,
+  "ts_img_token_end_index": 151668,
+  "ts_img_token_start_index": 151667,
+  "ts_token_id": 151669,
+  "use_cache": false,
+  "use_sliding_window": false,
+  "vision_config": {
+    "depth": 32,
+    "hidden_act": "silu",
+    "hidden_size": 1280,
+    "intermediate_size": 3420,
+    "num_heads": 16,
+    "in_chans": 3,
+    "out_hidden_size": 3584,
+    "patch_size": 14,
+    "spatial_merge_size": 2,
+    "spatial_patch_size": 14,
+    "window_size": 112,
+    "fullatt_block_indexes": [
+      7,
+      15,
+      23,
+      31
+    ],
+    "tokens_per_second": 2,
+    "temporal_patch_size": 2
+  },
+  "rope_scaling": {
+    "type": "mrope",
+    "mrope_section": [
+      16,
+      24,
+      24
+    ]
+  },
+  "vocab_size": 152064
+}

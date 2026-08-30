@@ -1,0 +1,35 @@
+data_dir = "./evaluation/ragas/data"
+default_quota = 150
+submission_interval = 10
+[judge]
+enabled = true
+max_workers = 8
+correct_threshold = 0.6
+max_retries = 3
+max_execution_time = 60
+report_metric = "score"
+[langsmith]
+enabled = false
+api_key = ""
+project_name = ""
+endpoint = "https://api.smith.langchain.com"
+[models]
+llm_type = "openai"
+# The paper uses GPT-4o-mini as the judge LLM for open-ended reasoning tasks.
+llm_model = "gpt-4o-mini"
+# Fill in your own API endpoint and key before running the evaluation.
+openai_api_base = "https://api.openai.com/v1/"
+openai_api_key = "YOUR_OPENAI_API_KEY"
+
+dashscope_api_key = "none"
+
+[embedding]
+openai_api_key = "YOUR_OPENAI_API_KEY"
+openai_api_base = "https://api.openai.com/v1/"
+
+[cms]
+enabled = false
+interval = 10
+contest_id = ""
+username = ""
+password = ""
