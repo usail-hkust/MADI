@@ -17,7 +17,7 @@ OUT_DIR="${OUT_DIR:-$REPO_ROOT/Models/Qwen25-VL-7B-Instruct-for-MADI}"
 
 mkdir -p "$OUT_DIR"
 
-if [ ! -f "$OUT_DIR/config.json" ] || [ ! -d "$OUT_DIR" ]; then
+if [ ! -f "$OUT_DIR/config.json" ]; then
     if [ -n "${LOCAL_SRC:-}" ]; then
         echo "Copying weights from $LOCAL_SRC ..."
         cp -r "$LOCAL_SRC/." "$OUT_DIR/"
