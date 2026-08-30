@@ -59,8 +59,8 @@ pip install -e .
 ```
 
 Required hardware: 4 × NVIDIA A800 (80G) for training as reported in the
-paper; fewer GPUs work with a reduced batch size. Evaluation runs on a single
-GPU.
+paper; fewer GPUs work with a reduced batch size (with CPU offload in the
+DeepSpeed config). Evaluation generation runs on 1–4 GPUs (the paper uses 4).
 
 ## Data preparation
 
