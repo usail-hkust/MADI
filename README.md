@@ -99,7 +99,7 @@ This reproduces the paper's two-stage training:
 
 | | Stage 1 (warmup) | Stage 2 (full fine-tuning) |
 |---|---|---|
-| Trainable | New modules only (LLM frozen) | All parameters |
+| Trainable | Vision tower + new modules (LLM frozen) | All parameters |
 | Steps | 230 | 1200 (save every 50) |
 | Dataset mix | `align_256` : `ift` = 0.9 : 0.1 | same |
 | Per-device batch × grad-accum | 1 × 128 | 2 × 64 |
