@@ -178,11 +178,14 @@ licenses (see the links above) and are not redistributed here.
 ## Citation
 
 ```bibtex
-@misc{madi,
-  title   = {From Consistency to Complementarity: Aligned and Disentangled
-             Multi-modal Learning for Time Series Understanding and Reasoning},
-  author  = {Anonymous},
-  year    = {2026}
+@misc{ni2026consistencycomplementarityaligneddisentangled,
+      title={From Consistency to Complementarity: Aligned and Disentangled Multi-modal Learning for Time Series Understanding and Reasoning}, 
+      author={Hang Ni and Weijia Zhang and Fei Wang and Zezhi Shao and Hao Liu},
+      year={2026},
+      eprint={2601.21436},
+      archivePrefix={arXiv},
+      primaryClass={cs.LG},
+      url={https://arxiv.org/abs/2601.21436}, 
 }
 ```
 
